@@ -17,29 +17,27 @@
         #mymodal {
             padding: 1.5em;
             background-color: lightblue;
-            border: 2 px solid black;
+            border: 2px solid black;
             width: 400px;
             display: none;
-            position: absolute; 
+            position: fixed;
             top: 50%;
             left: 50%;
-            margin-left: -100px
-
+            transform: translate(-50%, -50%);
         }
         #closing {
             text-align: right;
         }
 
-
-
     </style>
     <script>
         /* add code to open and close our subscribe form */
-        div id="mymodal"
-            <h2> Subscribe to our newsletter </h2>
-        <form>
-            <input type="text" id = "email" name = "email" placeholder="Enter your email">
-        </form>
+        function openmodal () {
+            document.getElementById("mymodal").style.display = "block";
+        }
+        function closemodal () {
+            document.getElementById("mymodal").style.display = "none";
+        }
     </script>
 
 </head>
