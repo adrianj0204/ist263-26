@@ -8,6 +8,7 @@ body {
     line-height: 1.6;
     color: #f3eee7;
     background-color: #121111;
+    min-height: 100vh;
 
     /* Grungy horror background */
     background-image:
@@ -23,8 +24,6 @@ body {
             #461417,
             transparent 580px
         );
-
-    min-height: 100vh;
 }
 
 /* Links */
@@ -290,6 +289,13 @@ hr {
 
 .poll .btn {
     margin-left: auto;
+}
+
+#result {
+    color: #ff7974;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 20px;
 }
 
 /* Footer */
