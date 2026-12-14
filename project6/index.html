@@ -2,31 +2,148 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>World of Horror - Home</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-  <h1>World of Horror</h1>
+  <header class="site-header">
 
-  <nav>
-    <a href="index.html">Home</a> |
-    <a href="types.html">Types of Horror</a> |
-    <a href="halloffame.html">Hall of Fame</a>
-  </nav>
+    <div class="header-left">
 
-  <hr>
+      <a href="index.html" class="logo">
+        <span class="logo-box"></span>
+        World of Horror
+      </a>
 
-  <h2>Welcome to the Dark Side</h2>
-  <p>Step inside if you dare. Explore the history, subgenres, and most infamous icons of horror cinema.</p>
+      <nav>
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="types.html">Types of Horror</a>
+        <a href="halloffame.html">Horror Hall of Fame</a>
+      </nav>
 
-  <img src="../project-images/pexels-valentin-ivantsov-2154772556-34963107 (1).jpg" alt="Haunted dark mansion at night" width="600">
+    </div>
 
-  <h3>Featured Horror Highlights</h3>
-  <ul>
-    <li>Discover legendary villains like Michael Myers, Jason, and Freddy.</li>
-    <li>Learn about different scary subgenres from Slasher to Found Footage.</li>
-    <li>Test your horror knowledge and brave the depths of the cinema hall of fame.</li>
-  </ul>
+    <a href="types.html" class="btn">Explore</a>
+
+  </header>
+
+  <main>
+
+    <section class="intro">
+
+      <h1>Welcome to the Dark Side</h1>
+
+      <p>
+        Step inside if you dare. Explore the history, subgenres,
+        and most infamous icons of horror cinema.
+      </p>
+
+    </section>
+
+    <figure>
+      <img
+        src="../project-images/pexels-valentin-ivantsov-2154772556-34963107%20(1).jpg"
+        alt="Haunted dark mansion at night"
+        style="width: 100%; height: 400px; object-fit: cover;
+        object-position: center 30%; border-radius: 8px;">
+
+      <figcaption style="text-align: center; color: #bbbbbb;">
+        Photo by Valentin Ivantsov on Pexels
+      </figcaption>
+    </figure>
+
+    <section>
+
+      <h2>Featured Horror Highlights</h2>
+
+      <ul>
+        <li>Discover legendary villains like Michael Myers, Jason, and Freddy.</li>
+        <li>Learn about different scary subgenres from Slasher to Found Footage.</li>
+        <li>Explore the most infamous characters in horror cinema.</li>
+      </ul>
+
+    </section>
+
+    <section class="genre-grid">
+
+      <article class="genre-card">
+
+        <figure>
+          <img
+            src="../project-images/pexels-eduardo-lopez-242403618-14206197.jpg"
+            alt="Mysterious hands pressing against frosted glass">
+
+          <figcaption>Photo by Eduardo Lopez on Pexels</figcaption>
+        </figure>
+
+        <h2>Types of Horror</h2>
+
+        <p>
+          From supernatural encounters to psychological nightmares,
+          discover what makes each horror subgenre terrifying.
+        </p>
+
+        <p>
+          <a href="types.html" class="btn">Explore Horror</a>
+        </p>
+
+      </article>
+
+      <article class="genre-card">
+
+        <figure>
+          <img
+            src="../project-images/daniel-obscura-JImisGmiY30-unsplash.jpg"
+            alt="Hockey mask inspired by Jason Voorhees">
+
+          <figcaption>Photo by Daniel Obscura on Unsplash</figcaption>
+        </figure>
+
+        <h2>Horror Hall of Fame</h2>
+
+        <p>
+          Meet the legendary villains who shaped horror cinema
+          and terrified audiences for generations.
+        </p>
+
+        <p>
+          <a href="halloffame.html" class="btn">Meet the Villains</a>
+        </p>
+
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <a href="index.html" class="logo">
+      <span class="logo-box"></span>
+      World of Horror
+    </a>
+
+    <div>
+
+      <h3>Explore</h3>
+
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="types.html">Types of Horror</a></li>
+        <li><a href="halloffame.html">Horror Hall of Fame</a></li>
+      </ul>
+
+    </div>
+
+    <div>
+      <h3>World of Horror</h3>
+      <p>&copy; 2026 World of Horror</p>
+    </div>
+
+  </footer>
 
 </body>
 </html>
